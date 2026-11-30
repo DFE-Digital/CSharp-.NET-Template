@@ -8,6 +8,8 @@ Treat NuGet restore warnings as errors
 
 Replace the obsolete cookie banner action element
 
+Add a sample test using `WebApplicationFactory` and GovUk.Frontend.AspNetCore.Testing.Xunit.v3
+
 ## 0.1.0
 
 Initial release
