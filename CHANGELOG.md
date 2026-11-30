@@ -8,6 +8,8 @@ Treat NuGet restore warnings as errors
 
 Replace the obsolete cookie banner action element
 
+Add an end-to-end tests project using Playwright and GovUk.Frontend.AspNetCore.Testing.Playwright
+
 ## 0.1.0
 
 Initial release
